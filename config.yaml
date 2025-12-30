@@ -1,0 +1,10 @@
+data:
+  path: data/data.csv
+  test_size: 0.3
+  random_state: 42
+
+model:
+  type: linear_regression
+
+output:
+  model_path: model.joblib

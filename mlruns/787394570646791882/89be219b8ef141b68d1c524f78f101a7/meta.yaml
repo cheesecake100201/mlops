@@ -1,0 +1,14 @@
+artifact_uri: file:///app/mlruns/787394570646791882/89be219b8ef141b68d1c524f78f101a7/artifacts
+end_time: 1767086745358
+entry_point_name: ''
+experiment_id: '787394570646791882'
+lifecycle_stage: active
+run_id: 89be219b8ef141b68d1c524f78f101a7
+run_name: unleashed-elk-718
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1767086745346
+status: 3
+tags: []
+user_id: root

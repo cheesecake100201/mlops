@@ -1,0 +1,14 @@
+artifact_uri: file:///app/mlruns/787394570646791882/d8e90d1e231b483a817b5717c40449f2/artifacts
+end_time: 1767086745375
+entry_point_name: ''
+experiment_id: '787394570646791882'
+lifecycle_stage: active
+run_id: d8e90d1e231b483a817b5717c40449f2
+run_name: auspicious-frog-817
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1767086745362
+status: 3
+tags: []
+user_id: root

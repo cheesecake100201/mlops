@@ -1,0 +1,71 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="Eslint" enabled="true" level="WARNING" enabled_by_default="true" />
+    <inspection_tool class="PyIncorrectDocstringInspection" enabled="false" level="WEAK WARNING" enabled_by_default="false" />
+    <inspection_tool class="PyInterpreterInspection" enabled="false" level="WARNING" enabled_by_default="false" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="sarvamai" />
+          <option value="pydantic-settings" />
+          <option value="azure-cognitiveservices-speech" />
+          <option value="azure-core" />
+          <option value="aiokafka" />
+          <option value="annotated-types" />
+          <option value="anyio" />
+          <option value="async-timeout" />
+          <option value="certifi" />
+          <option value="charset-normalizer" />
+          <option value="click" />
+          <option value="distro" />
+          <option value="exceptiongroup" />
+          <option value="fastapi" />
+          <option value="groq" />
+          <option value="gunicorn" />
+          <option value="h11" />
+          <option value="httpcore" />
+          <option value="httpx" />
+          <option value="hvac" />
+          <option value="idna" />
+          <option value="mypy-extensions" />
+          <option value="packaging" />
+          <option value="pathspec" />
+          <option value="platformdirs" />
+          <option value="py-healthcheck" />
+          <option value="pydantic" />
+          <option value="pydantic_core" />
+          <option value="python-dotenv" />
+          <option value="PyYAML" />
+          <option value="requests" />
+          <option value="six" />
+          <option value="sniffio" />
+          <option value="starlette" />
+          <option value="tabulate" />
+          <option value="tomli" />
+          <option value="typing_extensions" />
+          <option value="urllib3" />
+          <option value="uvicorn" />
+          <option value="pymongo" />
+          <option value="duckdb" />
+          <option value="python-dateutil" />
+          <option value="pandas" />
+          <option value="numpy" />
+          <option value="pyarrow" />
+          <option value="websockets" />
+          <option value="pydub" />
+          <option value="scipy" />
+          <option value="boto3" />
+          <option value="botocore" />
+          <option value="aiohttp" />
+          <option value="aioboto3" />
+          <option value="kafka-python" />
+          <option value="kafka-python-ng" />
+          <option value="mutagen" />
+        </list>
+      </option>
+    </inspection_tool>
+    <inspection_tool class="PyTypeCheckerInspection" enabled="false" level="WARNING" enabled_by_default="false" />
+    <inspection_tool class="SqlNoDataSourceInspection" enabled="false" level="WARNING" enabled_by_default="false" />
+  </profile>
+</component>
